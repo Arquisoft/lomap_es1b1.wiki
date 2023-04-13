@@ -1,4 +1,5 @@
 # 📋 Meeting minutes:
+* [13/04/2023](https://github.com/Arquisoft/lomap_es1b1/wiki/Acta-1-(13-04-2023))
 # 🗄 ADRs (Architecture decision records):
 * [ADR #1: Front end JavaScript library](https://github.com/Arquisoft/lomap_es1b1/wiki/ADR-%231:-Front-end-JavaScript-library)
 * [ADR #2: Backend Programming Language](https://github.com/Arquisoft/lomap_es1b1/wiki/ADR-%232:-Backend-Programming-Language)
